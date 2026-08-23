@@ -11,7 +11,7 @@
 ## Latest release
 
 <!-- AUTO_VERSION_START -->
-**Version 1.2.0 is currently available.**
+**Version 1.3.0 is currently available.**
 <!-- AUTO_VERSION_END -->
 
 [**Open the latest GitHub releases →**](https://github.com/ValoCookie/streamflight/releases)
@@ -41,6 +41,12 @@ Build recurring checks, reorder checklist rows by dragging, double-click a row t
 
 Maintain separate application, website and checklist setups for different games/channels and verify readiness before going live.
 
+### ValoCookie supporter identity
+
+- supporter presentation is synchronized with the ValoCookie app family
+- supporter cookie/title/footer behavior is preserved across OSD and StreamFlight
+- public supporter display data remains separate from private Patreon verification credentials
+
 ### Updates
 
 StreamFlight can check for updates while running and show a small non-focus-stealing notification with the ValoCookie update chime.
@@ -50,7 +56,7 @@ StreamFlight can check for updates while running and show a small non-focus-stea
 ## Project status
 
 <!-- AUTO_STATUS_START -->
-The latest public release is **v1.2.0**.
+The latest public release is **v1.3.0**.
 <!-- AUTO_STATUS_END -->
 
 Feedback and bug reports are welcome.
