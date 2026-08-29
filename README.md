@@ -1,70 +1,60 @@
 # StreamFlight
 
-**A Windows application-startup and pre-stream preparation workspace for streamers.**
+i kept forgetting dumb shit before stream so i made an app for it.
 
-> ### Streamer tools by ValoCookie
-> Created and officially published by **ValoCookie**.
-> Play osu!? **[Check out osu!StreamDeck →](https://github.com/ValoCookie/osu-Requests)** for Twitch requests, OBS overlays, Key Visualizer and Ranked Play tools.
+StreamFlight opens the apps and websites i normally use before going live, its basically a case of *open shit before streaming at once*
 
----
+and if you play osu!: [osu!StreamDeck](https://github.com/ValoCookie/osu-Requests)
 
-## Latest release
+## latest release
 
 <!-- AUTO_VERSION_START -->
-**Version 1.3.0 is currently available.**
+**Version 1.3.1 is currently available.**
 <!-- AUTO_VERSION_END -->
 
-[**Open the latest GitHub releases →**](https://github.com/ValoCookie/streamflight/releases)
+[download / releases](https://github.com/ValoCookie/streamflight/releases)
 
----
+## what it does
 
-## What it does
+- launch apps in whatever order you want
+- optional delays between launches
+- drag things around to reorder them
+- keep normal apps and background helpers separate
+- hotkeys for hidden helpers
+- cleanup rules for when stream is over
 
-### Application Startup
+### websites
 
-- launches applications in a chosen order
-- supports optional startup delays
-- application entries can be reordered by dragging
-- keeps normal apps and background helpers separate
-- supports hidden-helper access/hide hotkeys
-- supports end-session cleanup rules
+save the dashboards, moderation pages and random browser stuff you normally need for a specific stream setup.
 
-### Websites
+### checklists
 
-Keep dashboards, moderation pages and other browser tools attached to the correct stream profile.
+make reusable pre-stream checklists, drag them into whatever order makes sense, mark things done and reset the list for next time.
 
-### Reusable checklists
+### profiles
 
-Build recurring checks, reorder checklist rows by dragging, double-click a row to mark it complete, and reset the list for the next session.
+you can keep different app / website / checklist setups for different games or stream setups instead of changing everything every time.
 
-### Profiles and readiness
+### supporter stuff
 
-Maintain separate application, website and checklist setups for different games/channels and verify readiness before going live.
+StreamFlight uses the same supporter system as osu!StreamDeck.
 
-### ValoCookie supporter identity
+public supporter info stays separate from private Patreon verification credentials.
 
-- supporter presentation is synchronized with the ValoCookie app family
-- supporter cookie/title/footer behavior is preserved across OSD and StreamFlight
-- public supporter display data remains separate from private Patreon verification credentials
+### updates
 
-### Updates
+the app checks for updates while its running and lets you know when theres a new build.
 
-StreamFlight can check for updates while running and show a small non-focus-stealing notification with the ValoCookie update chime.
-
----
-
-## Project status
+## project status
 
 <!-- AUTO_STATUS_START -->
-The latest public release is **v1.3.0**.
+The latest public release is **v1.3.1**.
 <!-- AUTO_STATUS_END -->
 
-Feedback and bug reports are welcome.
+still being worked on
 
----
+## ownership
 
-## Ownership
+made by ValoCookie.
 
-Copyright © 2026 ValoCookie.
-
-**Original Creator and Official Publisher: ValoCookie.**
+© 2026 ValoCookie
