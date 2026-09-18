@@ -4,7 +4,7 @@ i kept forgetting dumb shit before stream so i made an app for it.
 
 StreamFlight opens the apps and websites i normally use before going live, its basically a case of *open shit before streaming at once*
 
-and if you play osu!: [osu!StreamDeck](https://github.com/ValoCookie/osu-Requests)
+and if you play osu!: [osu!StreamDeck](https://github.com/ValoCookie/osuStreamDeck)
 
 ## latest release
 
