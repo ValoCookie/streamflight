@@ -8,11 +8,7 @@ and if you play osu!: [osu!StreamDeck](https://github.com/ValoCookie/osuStreamDe
 
 ## latest release
 
-<!-- AUTO_VERSION_START -->
-**Version 1.3.1 is currently available.**
-<!-- AUTO_VERSION_END -->
-
-[download / releases](https://github.com/ValoCookie/streamflight/releases)
+[Download StreamFlight for Windows](https://github.com/ValoCookie/streamflight/releases/latest/download/StreamPreflight.exe) · [What changed](https://github.com/ValoCookie/streamflight/releases/latest)
 
 ## what it does
 
@@ -44,14 +40,6 @@ public supporter info stays separate from private Patreon verification credentia
 ### updates
 
 the app checks for updates while its running and lets you know when theres a new build.
-
-## project status
-
-<!-- AUTO_STATUS_START -->
-The latest public release is **v1.3.1**.
-<!-- AUTO_STATUS_END -->
-
-still being worked on
 
 ## ownership
 
